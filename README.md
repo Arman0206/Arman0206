@@ -17,7 +17,7 @@
 
 </div>
 
-✦ **About Me:** I'm Arman Sahu, an Electrical Engineering undergraduate at NIT Jamshedpur, graduating in 2028 (CGPA - 8.89/10).
+✦ **About Me:** I'm Arman Sahu, an undergraduate at NIT Jamshedpur, graduating in 2028 (CGPA - 8.89/10).
 
 I'm passionate about building AI-powered systems, backend engineering, and competitive programming. I enjoy turning ideas into reliable applications with proper evals, observability and CI/CD, and learning by shipping.
 
